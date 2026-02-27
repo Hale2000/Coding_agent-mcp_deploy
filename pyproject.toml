@@ -1,0 +1,10 @@
+[project]
+name = "mcp-deploy"
+version = "0.1.0"
+description = "Spring Boot Jar包自动部署工具 - 支持腾讯云、阿里云、华为云"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "paramiko>=3.0.0",
+    "fastmcp>=3.0.2",
+]

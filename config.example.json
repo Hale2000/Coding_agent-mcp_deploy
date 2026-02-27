@@ -1,0 +1,35 @@
+{
+  "ServerConfig": {
+    "host": "0.0.0.1",
+    "port": 22,
+    "user": "",
+    "password": " ",
+    "private_key_path": null,
+    "cloud_provider": "tencent"
+  },
+  "DeployConfig": {
+    "jar_path": "d:\\Workspace\\1111.jar",
+    "app_name": "111",
+    "server_port": 8080,
+    "nginx_port": 80,
+    "domain": null,
+    "deploy_path": "/tmp/deploy",
+    "java_version": "21",
+    "use_redis": true,
+    "use_mysql": false,
+    "use_mariadb": true,
+    "use_nginx": true
+  },
+  "DatabaseConfig": {
+    "host": "1.0.0.0",
+    "port": 3306,
+    "user": "root",
+    "password": "*",
+    "database": "embod",
+    "db_type": "mariadb",
+    "mysql_version": "8.0",
+    "mariadb_version": "10.11",
+    "redis_version": "7.0",
+    "redis_port": 6379
+  }
+}
